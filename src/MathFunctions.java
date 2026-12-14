@@ -1,25 +1,35 @@
 public class MathFunctions {
-    public static double PI;
-    public static double E;
 
-    static {
-        PI = 3.14159265359;
-        E = 2.71828182846;
+    // 1. Ikki int sonni qo'shish
+    public int add(int a, int b) {
+        return a + b;
     }
 
-    // Doira yuzini hisoblash: S = pi * r^2
-    public static double circleArea(double radius) {
-        return PI * radius * radius;
+    // 2. Ikki int sonni ayirish
+    public int sub(int a, int b) {
+        return a - b;
     }
 
-    // e ni berilgan darajaga oshirish: e^a
-    public static double powerOfE(double exponent) {
-        return Math.pow(E, exponent);
+    // 3. Ikki int sonni ko'paytirish
+    public int multiply(int a, int b) {
+        return a * b;
     }
 
-    // Uchburchak yuzini Geron formulasi orqali hisoblash
-    public static double triangleArea(double a, double b, double c) {
-        double semiPerimeter = (a + b + c) / 2.0;
-        return Math.sqrt(semiPerimeter * (semiPerimeter - a) * (semiPerimeter - b) * (semiPerimeter - c));
+    // 4. Ikki int sonni bo'lish
+    public int div(int a, int b) {
+        if (b == 0) {
+            throw new ArithmeticException("Nolga bo'lish mumkin emas!");
+        }
+        return a / b;
+    }
+
+    // 5. Bitta int sonning absolyut qiymati
+    public int abs(int a) {
+        return a < 0 ? -a : a;
+    }
+
+    // 6. Bitta int sonning kvadrat qiymati (a^2)
+    public int pow(int a) {
+        return a * a;
     }
 }

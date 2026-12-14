@@ -1,12 +1,12 @@
 public class Main {
     public static void main(String[] args) {
-        double radius = 5.0;
-        System.out.println("Doira yuzi (r = " + radius + "): " + MathFunctions.circleArea(radius));
+        MathFunctions mf = new MathFunctions();
 
-        double exponent = 2.0;
-        System.out.println("e^" + exponent + " = " + MathFunctions.powerOfE(exponent));
-
-        double a = 3.0, b = 4.0, c = 5.0;
-        System.out.println("Uchburchak yuzi (a=" + a + ", b=" + b + ", c=" + c + "): " + MathFunctions.triangleArea(a, b, c));
+        System.out.println("add (10 + 5): " + mf.add(10, 5));
+        System.out.println("sub (10 - 4): " + mf.sub(10, 4));
+        System.out.println("multiply (6 * 7): " + mf.multiply(6, 7));
+        System.out.println("div (20 / 4): " + mf.div(20, 4));
+        System.out.println("abs (-12): " + mf.abs(-12));
+        System.out.println("pow (5^2): " + mf.pow(5));
     }
 }
